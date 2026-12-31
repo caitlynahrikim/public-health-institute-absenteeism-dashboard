@@ -1,4 +1,4 @@
-## Purpose of the VA
+## Purpose of the Visual Analytics System
 The focus of our visual analytics system is absenteeism within western Mass counties. We were asked by 
 members of the Public Health Institute of Western MA to create a public-facing system that can visualize 
 the trends per county. We are looking at absenteeism from three angles:
